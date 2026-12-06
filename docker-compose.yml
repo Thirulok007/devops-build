@@ -1,0 +1,8 @@
+services:
+  app:
+    build: .
+    image: thirulok2001/dev:latest
+    container_name: devops-app
+    ports:
+      - "80:80"
+    restart: always
